@@ -1,0 +1,1 @@
+Une analyse du projet à partir du diagramme de SWOT
