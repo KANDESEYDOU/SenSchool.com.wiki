@@ -1,5 +1,25 @@
-             Depuis plusieurs années, le secteur de la distribution d’articles de papeterie et de fournitures de bureau reste inerte, tant en valeur qu’en volume.
-Dans un contexte économique dégradé, les particuliers réduisent leurs dépenses, notamment sur le segment des articles d’impression. De même, les entreprises et les administrations, de plus en plus soumises à des contraintes budgétaires, réduisent leur consommation en fournitures et articles de papeterie. Ce phénomène est accentué par la plus grande sensibilisation à l’écologie.
-Par ailleurs, la dématérialisation de plus en plus importante des supports de communication pèse sensiblement sur le secteur.
-Les professionnels du secteur se trouvent aussi confrontés à de fortes pressions concurrentielles. Les grandes surfaces alimentaires ont développé des gammes de produits sous marque de distributeur qui leur permettent d’être très compétitifs par rapport aux détaillants spécialisés (puissance d’achat). Le e-commerce continue également de se développer (sites généralistes proposant une offre en papeterie et fournitures de bureau,grandes enseignes spécialisées disposant d’un réseau physique et d’un site marchand) en s’appuyant sur un positionnement prix très agressif par rapports aux réseaux traditionnels.
-Dans ce contexte, le faible niveau de marge des papeteries indépendantes conduit les professionnels à rejoindre les réseaux sous enseigne afin de bénéficier de meilleures conditions d’achats et de diversifier leur offre (électronique, informatique, mobiliers de bureau, etc.). Les grandes surfaces spécialisées semblent les mieux armées à faire face à ces concurrents (grandes surfaces de vente, développement de marques de distributeur, profondeur de la gamme de produits, etc.).
+Les fournitures de bureau regroupent :
+- les consommables et accessoires bureautiques et informatiques, articles d'écriture, articles de papeterie, bureautique et mobilier, matériel informatique,
+- les articles de papeterie : produits façonnés (blocs, enveloppes, cahiers, etc.), papiers, classement (classeurs, pochettes, chemises, etc).
+Les données économiques
+- Unchiffre d'affaires de 5,1 milliards d'euros en 2012, en stagnation par rapport à 2011.
+- 35% des ventes en valeur du secteur générées par la papeterie en 2012.
+Les tendances du marché et faits marquants
+- Un marché atone depuis plusieurs années.
+- Une forte intensité concurrentielle intra- et extra- sectorielle.
+- Une tendance marquée au développement de gammes de produits éco-responsables.
+Lesacteurs
+- Une importante fragmentation du marché.
+- Deux leaders français sur le marché :
+- Lyreco
+- Fiducial Office Solutions
+Les clients
+- Des acheteurs qui privilégient Internet pour passer leurs commandes.
+- Des entreprises utilisant des outils e-achats optimisant la gestion des achats en ligne.
+Les enjeux
+Opportunités :
+- Les préoccupations environnementales et " durables " desentreprises : elles induisent le développement de gammes " vertes ", vecteur de croissance du secteur.
+- La volonté des acteurs de la filière de créer un classement écologique des produits.
+Menaces :
+- La nécessité pour les entreprises de réduire drastiquement les budgets de fonctionnement, notamment ceux consacrés aux achats non stratégiques.
+Les plans sociaux et les défaillances d'entreprisesinduisant, de fait, une réduction des effectifs salariés.
